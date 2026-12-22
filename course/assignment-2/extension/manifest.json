@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"PhishLens design verification","version":"0.2.2","permissions":["activeTab"],"action":{"default_popup":"popup.html"},"content_security_policy":{"extension_pages":"script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; connect-src 'self'"}}

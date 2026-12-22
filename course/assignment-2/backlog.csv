@@ -1,0 +1,16 @@
+Local key,Work package,Owner,Priority,Hours,Dependencies,Requirement IDs,Acceptance criterion,Week,Historical issue candidates
+B01,Freeze SRS and acceptance IDs,Aiym,Must,7,—,All,SRS rows reviewed against PA1; dated checkpoint.,1–3,PHD-1
+B02,Export a parity model and build oracle,Alibek,Must,9,B01,FR-02 BR-01,Recorded WASM error < 0.00001 and 60/60 bands on fixtures.,3–4,PHD-5
+B03,Build English warning and reason ordering,Sabina,Must,7,B02,FR-03,"Mock checks cover action, tie and absent reason.",3–4,PHD-6
+B04,Implement navigation and worker recovery,Aiym,Must,7,"B01,B02",FR-04 FR-06,"Deny, grant, change tab and restart without displaying an old result.",5,PHD-3
+B05,Review and implement translations,Sabina,Should,5,B03,FR-05,Three reviewed catalogues; switching preserves assessment.,6,PHD-7
+B06,Audit runtime privacy boundary,Aiym,Must,6,B04,SEC-01,"Zero events for credential reads, storage of URLs and external scan traffic.",7,PHD-3
+B07,Freeze split and cross-language parser,Alibek,Must,16,—,FR-01 DATA-01,"Publish archive hash, group overlap audit and shared fixtures.",1–5,PHD-12
+B08,Train and evaluate three candidates,Alibek,Must,22,B07,NFR-01,"Frozen predictions, comparison and exported-model parity table.",6–8,PHD-13 / PHD-14
+B09,Benchmark cold and warm UI latency,Sabina,Must,7,"B04,B08",NFR-02,100 warm scans and separate cold timings with device record.,7–8,PHD-10
+B10,Run usability and integration verification,Sabina,Must,13,B03,NFR-03,"Record 10 critical scenarios, 30 explanation cases and ≥10 SUS responses.",5–8,PHD-10
+B11,"Review ADRs, integrate CI and tag",Aiym,Must,11,B02,FR-02 SEC-01 IF-01,"Reviewed architecture, clean install and CI evidence linked to release. AT-13 contract tests pass.",3–6,PHD-2 / PHD-4 / PHD-19
+B12,Compare reference lookup and explain model,Alibek,Should,12,B07,FR-03 NFR-01,Snapshot date/hash or pending status; signed LR or tree sensitivity verified.,5–8,PHD-15 / PHD-16
+B13,Archive model and rerun from clean setup,Alibek,Must,7,"B08,B12",DATA-01,"Second run reproduces split, operator list and cutoffs.",9–10,PHD-15
+B14,Package release and review readiness,Aiym,Must,11,"B06,B11",SEC-01 NFR-03,Instructor-access check and clean-install record.,8–10,PHD-19
+B15,"Prepare demo, evidence and user guide",Sabina,Must,10,—,FR-03 NFR-03,"Fixture guide, evidence index and independent reproduction.","1–5,9–10",PHD-1
