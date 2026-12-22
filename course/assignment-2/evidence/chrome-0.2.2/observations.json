@@ -1,0 +1,43 @@
+{
+  "build": "a6a0295",
+  "extensionTree": "7397215b8a094ffe6398d31c577e24c22c0127c5",
+  "operator": "Codex",
+  "cases": [
+    {
+      "url": "http://a-b.test:52775/",
+      "version": "0.2.2",
+      "result": "Moderate risk. The host contains hyphens. Open the intended site from a trusted bookmark.",
+      "browser": "Chrome/159.0.8154.112",
+      "time": "2026-12-22T11:02:17.573Z",
+      "fixture": "http://a-b.test:52775/",
+      "screenshot": "moderate.png"
+    },
+    {
+      "url": "http://plain.test:52775/",
+      "version": "0.2.2",
+      "result": "Low risk. The address uses HTTP. Check the address before signing in.",
+      "browser": "Chrome/159.0.8154.112",
+      "time": "2026-12-22T11:02:26.700Z",
+      "fixture": "http://plain.test:52775/",
+      "screenshot": "low.png"
+    },
+    {
+      "url": "http://a-b-c.test:52775/",
+      "version": "0.2.2",
+      "result": "High risk. The host contains hyphens. Open the intended site from a trusted bookmark.",
+      "browser": "Chrome/159.0.8154.112",
+      "time": "2026-12-22T11:02:30.567Z",
+      "fixture": "http://a-b-c.test:52775/",
+      "screenshot": "high.png"
+    },
+    {
+      "url": null,
+      "version": "0.2.2",
+      "result": "Unsupported page. Open an HTTP or HTTPS page.",
+      "browser": "Chrome/159.0.8154.112",
+      "time": "2026-12-22T11:02:33.977Z",
+      "fixture": "about:blank",
+      "screenshot": "unsupported.png"
+    }
+  ]
+}
