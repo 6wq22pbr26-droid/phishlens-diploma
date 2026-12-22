@@ -1,4 +1,4 @@
-Local key,Work package,Owner,Priority,Hours,Dependencies,Requirement IDs,Acceptance criterion,Week,Historical issue candidates
+Local key,Work package,Owner,Priority,Hours,Dependencies,Requirement IDs,Acceptance criterion,Week,Verified YouTrack issues
 B01,Freeze SRS and acceptance IDs,Aiym,Must,7,—,All,SRS rows reviewed against PA1; dated checkpoint.,1–3,PHD-1
 B02,Export a parity model and build oracle,Alibek,Must,9,B01,FR-02 BR-01,Recorded WASM error < 0.00001 and 60/60 bands on fixtures.,3–4,PHD-5
 B03,Build English warning and reason ordering,Sabina,Must,7,B02,FR-03,"Mock checks cover action, tie and absent reason.",3–4,PHD-6
